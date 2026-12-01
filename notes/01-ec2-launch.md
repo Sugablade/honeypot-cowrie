@@ -1,4 +1,16 @@
-To begin this project, it is important that the honeypot is air-gapped from my system so that I won't be affected should the honeypot be compromised, which is the main reason why I'm hosting crowie on a virtual machine rather than hosting it on my raspberry pi, but I'll definitely be doing something with pihole!
+# 01 - Security Group
 
-<h1>Security Group</h1>
-https://github.com/user-attachments/assets/3ffab9d9-2d04-4f2a-8894-e2b274ec163b
+*Date: 2026-12-01*
+## Goal: Create a restricted security group to launch my EC2 instance so that no one except me may access the cloud-hosted VM while I'm setting it up. 
+
+Every single inbound-rule is set to my IP (redacted for privacy reasons) for now in the setup phase. 
+![Inbound-rules](../screenshots/Security-group1.png)
+Outbound rules are completely open at this time so I'm able to install packages. 
+![Outbound-rules](../screenshots/Security-group2.png)
+
+
+## Next steps:
+
+- Connect from WSL and record the instance's starting state
+- Move the real SSH to 22222
+- Expose ports 22 and 23 once Cowrie is up and running
