@@ -11,6 +11,7 @@ Outbound rules are completely open at this time so I'm able to install packages.
 
 ## Next steps:
 
+- Launch EC2 and document initial state of the virtual machine
 - Connect from WSL and record the instance's starting state
 - Move the real SSH to 22222
 - Expose ports 22 and 23 once Cowrie is up and running
